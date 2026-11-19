@@ -1,0 +1,71 @@
+.codeblock {
+  background: var(--navy-950);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin: 20px 0;
+}
+
+.codeblock-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--navy-900);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.codeblock-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.codeblock-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.codeblock-filename {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.codeblock-pre {
+  margin: 0;
+  padding: 16px 0;
+  overflow-x: auto;
+}
+
+.codeblock-line {
+  display: flex;
+  padding: 0 16px;
+  min-height: 1.6em;
+}
+
+.codeblock-lineno {
+  display: inline-block;
+  min-width: 28px;
+  margin-right: 16px;
+  text-align: right;
+  color: rgba(255, 255, 255, 0.25);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  user-select: none;
+}
+
+.codeblock-linetext {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  white-space: pre;
+  color: #e2e8f0;
+}
+
+.tok-keyword { color: #60a5fa; font-weight: 600; }
+.tok-string { color: #86efac; }
+.tok-number { color: #fbbf24; }
+.tok-comment { color: #64748b; font-style: italic; }
+.tok-ident { color: #e2e8f0; }
+.tok-punct { color: #94a3b8; }

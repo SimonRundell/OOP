@@ -1,0 +1,50 @@
+.callout {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--slate-200);
+  padding: 16px 18px;
+  margin: 20px 0;
+  border-left-width: 4px;
+}
+
+.callout-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.callout-body {
+  color: var(--slate-700);
+}
+
+.callout-body p:last-child {
+  margin-bottom: 0;
+}
+
+.callout-analogy {
+  background: var(--blue-100);
+  border-left-color: var(--blue-600);
+}
+.callout-analogy .callout-label { color: var(--navy-800); }
+
+.callout-key {
+  background: #eef2ff;
+  border-left-color: var(--navy-700);
+}
+.callout-key .callout-label { color: var(--navy-800); }
+
+.callout-try {
+  background: var(--green-50);
+  border-left-color: var(--green-600);
+}
+.callout-try .callout-label { color: var(--green-600); }
+
+.callout-warning {
+  background: var(--amber-50);
+  border-left-color: var(--amber-600);
+}
+.callout-warning .callout-label { color: var(--amber-600); }
